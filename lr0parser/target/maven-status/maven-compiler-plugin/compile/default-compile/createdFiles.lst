@@ -1,0 +1,11 @@
+com\mycompany\lr0parser\Lr0parser.class
+com\mycompany\lr0parser\Parser.class
+com\mycompany\lr0parser\DFAView.class
+com\mycompany\lr0parser\Lr0parser$3.class
+com\mycompany\lr0parser\Parser$Item.class
+com\mycompany\lr0parser\Lr0parser$1.class
+com\mycompany\lr0parser\Lr0parser$4.class
+com\mycompany\lr0parser\Lr0parser$2.class
+com\mycompany\lr0parser\Lr0parser$5.class
+com\mycompany\lr0parser\Parser$Rule.class
+com\mycompany\lr0parser\Parser$State.class
